@@ -29,3 +29,8 @@ The controller supports full GRBL‑style coordinate management.
 ---
 
 ## Transform Flow
+
+---
+
+## More Detail
+See **CNC_FIRMWARE_BOOK.md → Coordinate Systems**.
