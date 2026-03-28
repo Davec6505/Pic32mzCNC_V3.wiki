@@ -36,3 +36,18 @@ Responsibilities:
 ---
 
 ## Data Flow
+
+
+---
+
+## Modules
+- **Parser** — GRBL‑compatible G‑code interpreter  
+- **Planner** — Lookahead, junction deviation, S‑curve generation  
+- **Interpolator** — Converts segments into per‑axis velocity profiles  
+- **DDS Engine** — Generates precise step pulses  
+- **Protocol Layer** — GRBL v1.1 real‑time interface  
+
+---
+
+## More Detail
+See **CNC_FIRMWARE_BOOK.md → Firmware Architecture**.
