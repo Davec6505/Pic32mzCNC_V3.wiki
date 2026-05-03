@@ -18,7 +18,9 @@ pipeline, and configuration. For full technical detail, refer to the
 - GRBL v1.1 compatible G‑code and protocol
 - Laser mode with real‑time power scaling
 - Homing, limits, soft limits, safety alarms
-- Persistent NVM settings
+- Persistent NVM settings (`SETTINGS_VERSION = 8`)
+- Runtime per-axis driver selection (`$260–$263`) — TMC5160 or DRV8825 without firmware rebuild
+- TMC5160 SPI configuration — StealthChop, SpreadCycle, current and microstepping (`$200–$253`)
 - Modular, clean firmware architecture
 
 ---

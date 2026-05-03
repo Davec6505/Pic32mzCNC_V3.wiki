@@ -45,6 +45,11 @@ A summary table can be added here if desired.
 - Compatible with TMC5160, DRV8825, A4988, etc.
 - Shared enable pin for all drivers
 - Independent STEP/DIR per axis
+- **Runtime driver selection** — each axis independently assigned via `$260–$263` without firmware rebuild
+  - `1` = TMC5160 (SPI2 configuration + diagnostics)
+  - `2` = DRV8825 / step‑dir only (default)
+- TMC5160 uses SPI2 with separate CS GPIO per axis
+- Board capability gated at compile time by `HAS_TMC5160_AXIS` in `common.h`
 
 ---
 
